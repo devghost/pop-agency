@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pop! Design Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:#1A1A2E;background:#F5F5F7}
+.hero{background:linear-gradient(135deg,#FF3366,#6C63FF);color:white;padding:120px 20px;text-align:center}
+.hero h1{font-family:'Poppins',sans-serif;font-size:4rem;margin-bottom:20px;letter-spacing:-2px}
+.hero p{font-size:1.4rem;opacity:0.9;max-width:600px;margin:0 auto}
+.services{padding:80px 20px;max-width:1200px;margin:0 auto}
+.services h2{font-family:'Poppins',sans-serif;font-size:2.5rem;text-align:center;margin-bottom:50px;color:#1A1A2E}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.card{background:white;border-radius:16px;padding:40px;box-shadow:0 4px 24px rgba(0,0,0,0.06);transition:transform 0.3s,box-shadow 0.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 12px 40px rgba(0,0,0,0.12)}
+.card h3{font-family:'Poppins',sans-serif;color:#FF3366;margin-bottom:12px;font-size:1.3rem}
+.card p{color:#666;line-height:1.6}
+.about{background:#1A1A2E;color:white;padding:100px 20px;text-align:center}
+.about h2{font-family:'Poppins',sans-serif;font-size:2.5rem;margin-bottom:20px;color:#00D4AA}
+.about p{max-width:700px;margin:0 auto;line-height:1.8;opacity:0.85;font-size:1.1rem}
+.contact{padding:100px 20px;max-width:600px;margin:0 auto;text-align:center}
+.contact h2{font-family:'Poppins',sans-serif;font-size:2.5rem;margin-bottom:40px;color:#6C63FF}
+.contact input,.contact textarea{width:100%;padding:16px;margin-bottom:16px;border:2px solid #eee;border-radius:10px;font-size:1rem;font-family:'Inter',sans-serif;transition:border-color 0.3s}
+.contact input:focus,.contact textarea:focus{outline:none;border-color:#6C63FF}
+.contact button{background:linear-gradient(135deg,#FF3366,#6C63FF);color:white;border:none;padding:16px 48px;border-radius:10px;font-size:1.1rem;font-family:'Poppins',sans-serif;cursor:pointer;transition:opacity 0.3s}
+.contact button:hover{opacity:0.9}
+footer{background:#1A1A2E;color:rgba(255,255,255,0.6);text-align:center;padding:40px;font-size:0.9rem}
+@media(max-width:768px){.hero h1{font-size:2.5rem}.hero p{font-size:1.1rem}}
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>Pop!</h1>
+<p>Design that pops. Ideas that stick.</p>
+</section>
+<section class="services">
+<h2>What We Do</h2>
+<div class="grid">
+<div class="card"><h3>Web Design</h3><p>Beautiful, responsive websites that convert visitors into customers.</p></div>
+<div class="card"><h3>Brand Identity</h3><p>Logos, color systems, and visual guidelines that make you unforgettable.</p></div>
+<div class="card"><h3>UI/UX Design</h3><p>Intuitive interfaces and seamless experiences users actually love.</p></div>
+<div class="card"><h3>Motion Graphics</h3><p>Dynamic animations that bring your brand story to life.</p></div>
+</div>
+</section>
+<section class="about">
+<h2>About Pop!</h2>
+<p>We're a bold, creative design agency on a mission to make every brand unforgettable. Founded in 2024, we combine vibrant aesthetics with strategic thinking to deliver work that truly pops.</p>
+</section>
+<section class="contact">
+<h2>Get in Touch</h2>
+<form onsubmit="event.preventDefault();alert('Thanks! We will be in touch.')">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Tell us about your project"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+<footer>
+<p>&copy; 2026 Pop! Design Agency. All rights reserved.</p>
+</footer>
+</body>
+</html>
